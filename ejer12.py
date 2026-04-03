@@ -13,3 +13,17 @@ print(mi_diccionario)
 #eliminar un elemento
 del mi_diccionario['ciudad']
 print(mi_diccionario)
+
+#Obtener claves del diccionario
+print(mi_diccionario.keys())
+
+#Obtener valores de l diccionario
+print(mi_diccionario.values())
+
+#verificar si una clave existe
+if 'ciudad' in mi_diccionario:
+    print("clave encontrada")
+    
+#Recorrido de un diccionario
+for clave, valor in mi_diccionario.items():
+    print("[clave: ]",clave,"[valor: ]",valor)

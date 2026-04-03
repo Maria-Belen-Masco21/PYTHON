@@ -14,3 +14,6 @@ print(curso.find("cia"))
 #reemplazos
 print(curso.replace("para","FOR"))
 print(curso)
+
+#operador
+print("FOR" in curso)

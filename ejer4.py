@@ -11,17 +11,17 @@ print(10 // 4)
 print(10 % 3)
 
 #exponente
-print(2 **4)
+print(2 ** 4)
 
 x=10
 x=x + 5
 print(x)
-
+#operador de asignacion compacto
 y=20
 y *=5
 print(y)
 
 #presedencia
-x = 10 + 3 * 2
+x = 10 + (3 * 2)
 print(x)
 

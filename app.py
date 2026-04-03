@@ -1,4 +1,4 @@
-print("hola mundo desde python")
+print("hola mundo desde python!!")
  #variables en python
  #enteros
 edad = 20
@@ -15,4 +15,4 @@ print("precio: "+ str(precio))
 
 #entrada de datos
 nombre = input("introduce tu nombre: ")
-print("hola"+nombre)
+print("Hola"+nombre)

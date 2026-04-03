@@ -15,5 +15,5 @@ elif temperatura > 10:
 else:
 	print("hace frio brrrr")
 	
-	print("proceso concluido")
+print("proceso concluido")
 	
